@@ -14,8 +14,8 @@ function App() {
 
         <div className="mt-6">
           <span className="bg-red-600 text-white px-4 py-2 rounded-lg">
-            Project Initialized by varun yadav 
-            
+            Project Initialized  
+
           </span>
         </div>
       </div>

@@ -1,0 +1,2 @@
+[functions.verify-biller-pin]
+verify_jwt = false
